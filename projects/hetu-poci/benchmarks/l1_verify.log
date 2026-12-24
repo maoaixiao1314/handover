@@ -1,0 +1,4 @@
+VRF valid 29
+00:25:55 DBG verifier done backend=groth16 curve=bn254 took=2.279041
+VERIFIED 1 3092
+PASS statement 29 3277 134e0f35f34500299254c79cf13b7edb4f0e59ae0616b029d6a3b5d6e44b00cf

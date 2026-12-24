@@ -1,0 +1,35 @@
+[90m16:25:08[0m [32mINF[0m [1mcompiling circuit[0m
+[90m16:25:08[0m [32mINF[0m [1mparsed circuit inputs[0m [36mnbPublic=[0m6 [36mnbSecret=[0m32798
+[90m16:25:10[0m [32mINF[0m [1mbuilding constraint builder[0m [36mnbConstraints=[0m637274
+pc compile 637274 constraints 692493 internal 2.299038564s
+pc setup 35.675487205s vk 67a3e06c8f06caa9653dd553ba820331759f3da7de878f9c4f85a9b99abe5572
+pc setup_with_io 36.079612704s
+[INFO] ICICLE backend loaded from $ICICLE_BACKEND_INSTALL_DIR=/tmp/hetu-segments.TPAZa9Tz/ic/lib/backend
+prover device CUDA 0 visible 1
+READY
+[90m16:25:48[0m DBG precomputing proving key in GPU [36macceleration=[0micicle [36mbackend=[0mgroth16 [36mcurve=[0mbn254 [36mnbConstraints=[0m637274
+[90m16:25:48[0m [32mINF[0m [1mPinToGPU enabled - pre-loading all vectors to GPU memory[0m
+[90m16:25:48[0m DBG Pinning G1.A to GPU
+[90m16:25:48[0m DBG Pinning G1.B to GPU
+[90m16:25:48[0m DBG Pinning G1.K to GPU
+[90m16:25:48[0m DBG Pinning G1.Z to GPU
+[90m16:25:48[0m DBG Pinning G2.B to GPU
+[90m16:25:48[0m DBG Pinning commitment key basis to GPU [36mcommitment=[0m0
+[90m16:25:48[0m DBG Pinning commitment key BasisExpSigma to GPU [36mcommitment=[0m0
+[90m16:25:48[0m [32mINF[0m [1mAll vectors pinned to GPU successfully[0m
+[90m16:25:48[0m DBG Using pinned commitment key basis for MSM [36macceleration=[0micicle [36mbackend=[0mgroth16 [36mcommitment=[0m0 [36mcurve=[0mbn254 [36mnbConstraints=[0m637274
+[90m16:25:49[0m DBG constraint system solver done [36mnbConstraints=[0m637274 [36mtook=[0m388.858502
+[90m16:25:49[0m DBG Using pinned commitment key BasisExpSigma for POK MSM [36macceleration=[0micicle [36mbackend=[0mgroth16 [36mcommitment=[0m0 [36mcurve=[0mbn254 [36mnbConstraints=[0m637274
+[90m16:25:49[0m DBG Freed all privateCommittedValuesDevice after POK [36macceleration=[0micicle [36mbackend=[0mgroth16 [36mcurve=[0mbn254 [36mnbConstraints=[0m637274
+[90m16:25:49[0m DBG Using pinned G1.A from GPU [36macceleration=[0micicle [36mbackend=[0mgroth16 [36mcurve=[0mbn254 [36mnbConstraints=[0m637274
+[90m16:25:49[0m DBG Using pinned G1.B from GPU [36macceleration=[0micicle [36mbackend=[0mgroth16 [36mcurve=[0mbn254 [36mnbConstraints=[0m637274
+[90m16:25:49[0m DBG Using pinned G2.B from GPU [36macceleration=[0micicle [36mbackend=[0mgroth16 [36mcurve=[0mbn254 [36mnbConstraints=[0m637274
+[90m16:25:49[0m DBG Using pinned G1.Z from GPU [36macceleration=[0micicle [36mbackend=[0mgroth16 [36mcurve=[0mbn254 [36mnbConstraints=[0m637274
+[90m16:25:49[0m DBG Using pinned G1.K from GPU [36macceleration=[0micicle [36mbackend=[0mgroth16 [36mcurve=[0mbn254 [36mnbConstraints=[0m637274
+[90m16:25:49[0m DBG prover done [36macceleration=[0micicle [36mbackend=[0mgroth16 [36mcurve=[0mbn254 [36mnbConstraints=[0m637274 [36mtook=[0m293.414086
+PROVED 1068480
+gpu_window_J 129.162 wall_s 1.0686264969408512
+total_s 2.318226804025471 total_card_J 237.331
+[90m16:25:49[0m DBG verifier done [36mbackend=[0mgroth16 [36mcurve=[0mbn254 [36mtook=[0m3.482841
+verified_us 3780 bytes 196
+rejected 6
