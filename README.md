@@ -9,6 +9,7 @@
 | **Loka Twin / LokaChat** | [projects/loka-twin/HANDOVER.md](./projects/loka-twin/HANDOVER.md) | 活跃开发（`feat/twin-v2` / `feat/twin-v2-ui`） | 2026-12-25 |
 | **Behavioral Data Pipeline（行为模型数据工程）** | [projects/behavioral-data-pipeline/HANDOVER.md](./projects/behavioral-data-pipeline/HANDOVER.md) | V2.1 前 79 本（35,887 条）已交付 GPU，第 80 本暂停待续 | 2026-12-25 |
 | **Hetu PoCI（因果推理挖矿共识）** | [projects/hetu-poci/HANDOVER.md](./projects/hetu-poci/HANDOVER.md) | 核心架构与 H100 最小闭环已通过，文档已推 `hetu-pouw` 的 `feat/hetu-poci-spec`，待 Codex 跑 Bench 1–4 | 2026-12-25 |
+| **Atoshi V2（10万亿重启/合约加固/公链重构）** | [projects/atoshi-v2/HANDOVER.md](./projects/atoshi-v2/HANDOVER.md) | 合约 (`435319d`) 与公链 (`ae6fcf6`，含永强准入/治理/奖励/20%上限) 已合并推远端，待交叉审计与填入准入名单 | 2026-12-26 |
 
 ---
 
